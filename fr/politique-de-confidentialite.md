@@ -6,7 +6,7 @@ permalink: /fr/confidentialite/
 ---
 # AstroSky — Politique de confidentialité
 
-**Version :** `2026-11-21`
+**Version :** `2026-11-28`
 
 Cette politique couvre le serveur Minecraft AstroSky (`astrosky.gg`), sa boutique (`astrosky.gg/store`), son site
 (`astrosky.gg`) et son adresse de contact (`support@astrosky.gg`).
@@ -28,7 +28,11 @@ Cette politique couvre le serveur Minecraft AstroSky (`astrosky.gg`), sa boutiqu
   danger.
 - Personne ne suit le chat ni les messages privés en direct, et aucun outil automatique ne sanctionne qui que ce soit.
   Deux contrôles automatiques peuvent arrêter un message du chat public avant son envoi : une limite de vitesse, qui ne le lit pas, et un filtre des liens vers d'autres sites et d'une liste de mots, qui lit le texte pour décider. Nous ne vendons jamais
-  vos données et ne nous en servons jamais pour la publicité, le marketing ou le profilage.
+  vos données et ne nous en servons jamais pour la publicité ni le marketing.
+- Pour comprendre comment on joue et améliorer le serveur, l'exploitant garde **12 mois** des statistiques de jeu par
+  joueur (temps de jeu, progression, économie ; jamais le chat, l'adresse IP ni la position). Il est seul à les voir,
+  et elles ne servent jamais seules à sanctionner. Ensuite, une copie est gardée chiffrée sur l'ordinateur de
+  l'exploitant jusqu'à **24 mois**, seulement pour vérifier un problème, jamais pour analyser votre jeu (section 3).
 - Le serveur et ses enregistrements sont hébergés par OVHcloud à Vint Hill, en Virginie (États-Unis) (section 9).
 - Si vous achetez, c'est Tebex qui vous vend l'article et s'occupe du paiement. Nous ne voyons jamais votre numéro de carte.
 - Notre serveur utilise le plugin officiel de Tebex. Pour chaque joueur qui se connecte, qu'il achète ou non, il envoie à Tebex votre identifiant de compte Minecraft, votre pseudo, votre adresse IP et l'heure de votre connexion (section 8).
@@ -73,6 +77,10 @@ création.
 | Historique du marché (hôtel des ventes) : vendeur, acheteur, objet, prix ; les ventes des coffres-boutiques n'apparaissent que dans les enregistrements de sûreté | faire fonctionner le marché, expliquer une vente contestée, détecter une fraude économique | 90 jours au plus |
 | Journal des votes : votre compte, la liste de serveurs, la date, vos achats en points de vote et toute correction (la liste nous envoie aussi l'adresse IP d'où vous avez voté : elle n'est jamais écrite ; pour les Nebula de vote seulement, elle devient en mémoire une empreinte qui change chaque jour, pour qu'une connexion ne reçoive les Nebula d'une liste qu'une fois par jour, et elle est oubliée à la fin du jour UTC ou au redémarrage du serveur) | corriger une fraude au vote, répondre à un crédit contesté | 90 jours au plus |
 | Événements de détection de l'anti-triche | détecter la triche | 88 jours, supprimés avec le journal du serveur ; seul un extrait gardé pour un dossier suit ce dossier |
+| Statistiques de jeu par joueur, pour chaque jour de jeu : heures de connexion, temps de jeu (temps inactif compris) et temps passé dans chaque monde ; progression du bloc magique et de l'île ; coins gagnés et dépensés ; métiers ; missions, défis et collections réussis ; votes ; Nebula gagnées en jeu et dépensées ; clés gagnées et ouvertes ; les statistiques que Minecraft tient pour chaque joueur depuis sa première connexion (blocs minés et posés, objets fabriqués et utilisés, créatures vaincues, morts, distances parcourues), sauf ce qui touche d'autres joueurs ; nombre d'alertes de nos règles de détection ; votre pseudo actuel. Jamais le chat, les messages privés, les commandes, l'adresse IP, le pays, la position, vos liens avec d'autres joueurs, vos anciens pseudos ni vos achats | comprendre comment on joue sur AstroSky et améliorer le serveur. Seul l'exploitant les consulte, depuis une page privée qui n'est pas sur Internet, jamais en jeu ; chaque page consultée est journalisée, sauf pendant un démarrage, un gel ou un arrêt du serveur. Elles ne servent jamais seules à sanctionner : elles peuvent seulement nous amener à ouvrir un dossier, dont la preuve vient des enregistrements de sûreté | **12 mois**, puis suppression automatique ; supprimées sur demande, seules ou avec votre compte. L'outil qui les calcule enregistre aussi certaines données exclues (anciens pseudos, joueurs tués par un autre joueur, version du jeu, expulsions et bannissements) : nous les supprimons chaque jour, sans les consulter |
+| Alertes de nos règles de détection de la triche et de la fraude (gains, échanges ou clés impossibles en jeu normal) : seuls les dépassements sont gardés | détecter la triche et la fraude ; une alerte n'entraîne jamais de sanction automatique | 88 jours ; rattachées à un dossier : la durée de ce dossier |
+| Copie d'archive des statistiques de jeu par joueur, quand elles sortent des 12 mois : votre identifiant de compte Minecraft, votre pseudo et les mêmes statistiques que la ligne ci-dessus, sauf les statistiques de Minecraft, heures de connexion et nombre d'alertes compris. Jamais ce que cette ligne exclut | vérifier un problème : répondre à votre demande d'accès ou d'effacement, vérifier une progression ou des objets perdus à votre demande, examiner un incident qui touche les données, ou signaler un dossier. Jamais pour analyser votre jeu, jamais comme preuve contre vous. Seul l'exploitant peut l'ouvrir, et il inscrit d'abord chaque ouverture dans un journal, avec son motif | **24 mois** après le jour de jeu, en un seul exemplaire, dans un espace chiffré sur l'ordinateur de l'exploitant, ouvert seulement pendant son usage, sans sauvegarde, que seul l'exploitant peut ouvrir ; effacée dans les 30 jours si vous demandez la suppression de ces statistiques ou de votre compte |
+| Mesures de santé du serveur et statistiques d'ensemble sans nom (performance, nombre de joueurs, nouveaux joueurs et retours, progression, totaux de votes par liste de serveurs, de Nebula, de clés, de coins et des ventes de la boutique) | exploiter le serveur et suivre son évolution | 12 mois |
 | Signalements restés sans suite | traiter les signalements | 90 jours au plus |
 | Sanctions : la mesure, la règle, la raison, qui a décidé, l'appel (jamais une adresse IP) | appliquer et expliquer une sanction, traiter un appel, reconnaître une récidive | tant que la sanction s'applique, puis 12 mois après sa fin |
 | Extraits gardés comme preuve dans un dossier | enquêter, décider, traiter l'appel | 30 jours sans incident ouvert ; sinon jusqu'à 30 jours après la fin du délai d'appel |
@@ -168,6 +176,7 @@ adresse courriel et vos données de paiement) est traité par Tebex selon sa pro
 l'explique sa politique.
 
 - Tebex nous transmet les détails d'achat listés à la section 3, pour que nous puissions livrer votre achat.
+- Pour suivre le total de nos ventes, chaque achat, remboursement ou contestation lance aussi sur notre serveur une commande qui ne contient que le paquet et son prix, jamais votre pseudo ni aucun identifiant. Le serveur n'en garde que les totaux de chaque jour, par paquet.
 - Dans son tableau de bord, Tebex nous montre aussi le nom et l'adresse courriel que vous avez donnés au paiement, et
   l'adresse IP utilisée. Nous ne les consultons que pour répondre à votre demande ou examiner une contestation de paiement ; chaque consultation est notée dans notre journal des accès, et nous ne les copions pas dans nos propres
   registres.
@@ -260,7 +269,7 @@ protection des données de votre pays.
   confiance qui l'aide pour un appel peut lire le dossier en appel. Avant une suspension ou un bannissement qui suit
   un dossier où quelqu'un est peut-être en danger, l'exploitant demande, si possible, à un second adulte de confiance
   de l'examiner ; cette personne peut lire le dossier concerné, aux mêmes conditions. Nos outils de modération
-  journalisent chaque consultation d'un enregistrement personnel, avec son motif, avant qu'elle ait lieu. Les autres assistants d'IA dont nous nous servons pour écrire du code et des documents n'ont pas le droit de se connecter au serveur et ne reçoivent jamais de données de joueurs.
+  journalisent chaque consultation d'un enregistrement personnel, avec son motif, avant qu'elle ait lieu. Les statistiques de jeu par joueur (section 3) ne sont visibles que de l'exploitant ; chaque page qu'il consulte est journalisée automatiquement, avec le motif « analyse », sauf pendant un démarrage, un gel ou un arrêt du serveur. Leur copie d'archive ne s'ouvre que pour l'un des motifs de la section 3, inscrit au journal avant l'ouverture. Les autres assistants d'IA dont nous nous servons pour écrire du code et des documents n'ont pas le droit de se connecter au serveur et ne reçoivent jamais de données de joueurs.
 - **Conservation et destruction :** chaque type de donnée a une durée (section 3), appliquée chaque jour par une
   suppression automatique.
 - **Plaintes et demandes :** traitées par le responsable, par écrit, dans les 30 jours (section 12).

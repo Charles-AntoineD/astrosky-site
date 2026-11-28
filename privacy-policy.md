@@ -6,7 +6,7 @@ permalink: /privacy/
 ---
 # AstroSky — Privacy Policy
 
-**Version:** `2026-11-21`
+**Version:** `2026-11-28`
 
 This policy covers the AstroSky Minecraft server (`astrosky.gg`), its store (`astrosky.gg/store`), its website
 (`astrosky.gg`) and its contact address (`support@astrosky.gg`).
@@ -25,7 +25,11 @@ This policy covers the AstroSky Minecraft server (`astrosky.gg`), its store (`as
   log the reason before each look. Private messages are read only if one of the people in the conversation reports
   them, if an incident or a written rule concerns one of them, or if someone may be in danger.
 - No person watches chat or private messages live, and no automated tool sanctions anyone. Two automatic checks can stop a public chat message before it is sent: a speed limit, which does not read it, and a filter for links to other websites and for a list of words, which reads the text to decide. We never sell your data and never use it for
-  advertising, marketing or profiling.
+  advertising or marketing.
+- To understand how people play and to improve the server, the operator keeps **12 months** of game statistics for
+  each player (playtime, progress, economy; never chat, IP address or location). Only the operator sees them, and they
+  are never used on their own to sanction anyone. After that, a copy is kept encrypted on the operator's computer
+  for up to **24 months**, only to check a problem, never to analyse how you play (section 3).
 - The server and its records are hosted by OVHcloud in Vint Hill, Virginia, United States (section 9).
 - If you buy something, Tebex sells it to you and handles the payment. We never see your card number.
 - Our server runs the official Tebex plugin. For every player who joins, whether or not they buy, it sends Tebex your Minecraft account ID, your username, your IP address and the time you joined (section 8).
@@ -69,6 +73,10 @@ section 10 if a player turns out to be under 18.
 | Market history (auction house): seller, buyer, item, price; chest shop sales appear only in the safety records | run the market, explain a disputed sale, detect economic fraud | 90 days at most |
 | Vote journal: your account, the server list, the date, what you bought with vote points and any correction (the list also sends us the IP address you voted from: it is never written down; for vote Nebula only, it is turned in memory into a fingerprint that changes every day, so that one connection gets a list's Nebula once a day, and forgotten at the end of the UTC day or when the server restarts) | correct vote fraud, answer a disputed credit | 90 days at most |
 | Anti-cheat detection events | detect cheating | 88 days, deleted with the server log; only an excerpt kept for a case follows that case |
+| Game statistics for each player, for each day played: join times, playtime (idle time included) and time spent in each world; progress of the magic block and of the island; coins earned and spent; jobs; missions, challenges and collections completed; votes; Nebula earned in game and spent; keys earned and opened; the statistics Minecraft keeps for each player since their first join (blocks mined and placed, items crafted and used, creatures defeated, deaths, distances travelled), except anything about other players; number of alerts from our detection rules; your current username. Never chat, private messages, commands, IP address, country, location, your links with other players, your past usernames or your purchases | understand how people play on AstroSky and improve the server. Only the operator looks at them, from a private page that is not on the Internet, never in game; every page viewed is logged, except during a server start, freeze or stop. They are never used on their own to sanction anyone: they can only lead us to open a case, whose evidence comes from the safety records | **12 months**, then deleted automatically; deleted on request, on their own or with your account. The tool that computes them also records some excluded data (past usernames, players killed by another player, game version, kicks and bans): we delete it every day, without looking at it |
+| Alerts from our rules for detecting cheating and fraud (gains, trades or keys impossible in normal play): only the alerts that cross a limit are kept | detect cheating and fraud; an alert never leads to an automatic sanction | 88 days; when attached to a case: as long as that case |
+| Archive copy of the per-player game statistics, once they leave the 12 months: your Minecraft account identifier, your username and the same statistics as the row above, except the Minecraft statistics, join times and number of alerts included. Never what that row excludes | check a problem: answer your request for access or deletion, check lost progress or items at your request, look into an incident that affects the data, or flag a case. Never to analyse how you play, never as evidence against you. Only the operator can open it, and the operator first records every opening in a log, with its reason | **24 months** after the day played, in a single copy, in an encrypted space on the operator's computer, opened only while in use, with no backup, that only the operator can open; deleted within 30 days if you ask us to delete these statistics or your account |
+| Server health measures and overall statistics without names (performance, number of players, new and returning players, progress, totals of votes per server list, Nebula, keys, coins and store sales) | run the server and follow how it changes | 12 months |
 | Reports that lead to no action | handle reports | 90 days at most |
 | Sanctions: the measure, the rule, the reason, who decided, the appeal (never an IP address) | apply and explain a sanction, handle an appeal, recognise repeat offences | while the sanction applies, then 12 months after it ends |
 | Excerpts kept as evidence for a case | investigate, decide, handle the appeal | 30 days if no incident is open; otherwise until 30 days after the appeal period ends |
@@ -156,6 +164,7 @@ handled by Tebex under its own privacy policy (checkout.tebex.io/privacy), and T
 pages use cookies, as its policy explains.
 
 - Tebex tells us the purchase details listed in section 3, so that we can deliver your purchase.
+- To follow our total sales, each purchase, refund or dispute also runs a command on our server that contains only the package and its price, never your username or any identifier. The server keeps only the totals for each day, for each package.
 - In its dashboard, Tebex also shows us the name and email address you gave at checkout, and the IP address you
   used. We look at them
   only to answer your request or check a payment dispute; each look is noted in our access log, and we do
@@ -242,7 +251,7 @@ complaint with it. If you live elsewhere, you can also contact the data protecti
   moderator can read the records of that case. The operator reviews appeals; a trusted adult who helps with an appeal
   can read the case under appeal. Before a suspension or a ban that follows a case where someone may be in danger,
   the operator asks, where possible, a second trusted adult to review it; that person can read the case concerned,
-  on the same terms. Our moderation tools log each look at personal records, with its reason, before it happens. The other AI assistants we use to write code and documents are not allowed to connect to the server and are never given player data.
+  on the same terms. Our moderation tools log each look at personal records, with its reason, before it happens. The per-player game statistics (section 3) are visible to the operator only; every page the operator views is logged automatically, with the reason "analysis", except during a server start, freeze or stop. Their archive copy is opened only for one of the reasons in section 3, logged before the opening. The other AI assistants we use to write code and documents are not allowed to connect to the server and are never given player data.
 - **Retention and destruction:** each kind of data has a duration (section 3), applied by automatic deletion every
   day.
 - **Complaints and requests:** handled by the person in charge, in writing, within 30 days (section 12).
