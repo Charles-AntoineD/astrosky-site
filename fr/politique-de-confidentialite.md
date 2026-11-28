@@ -6,7 +6,7 @@ permalink: /fr/confidentialite/
 ---
 # AstroSky — Politique de confidentialité
 
-**Version :** `2026-11-28`
+**Version :** `2026-11-29`
 
 Cette politique couvre le serveur Minecraft AstroSky (`astrosky.gg`), sa boutique (`astrosky.gg/store`), son site
 (`astrosky.gg`) et son adresse de contact (`support@astrosky.gg`).

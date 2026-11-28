@@ -6,7 +6,7 @@ permalink: /privacy/
 ---
 # AstroSky — Privacy Policy
 
-**Version:** `2026-11-28`
+**Version:** `2026-11-29`
 
 This policy covers the AstroSky Minecraft server (`astrosky.gg`), its store (`astrosky.gg/store`), its website
 (`astrosky.gg`) and its contact address (`support@astrosky.gg`).
